@@ -3,8 +3,8 @@ class PiSessions < Formula
 
   desc "Terminal UI for browsing, previewing, resuming and managing pi sessions"
   homepage "https://github.com/psychobarge/pi-sessions"
-  url "https://files.pythonhosted.org/packages/64/84/f4cda12766465cf560644c2a402feb2445e93c657ce85c3820bf0f99a664/pi_sessions_tui-1.0.0.tar.gz"
-  sha256 "f904c4c20da6e90624ed35a6b9596ed04463c9e65cd8a5081d3780fca018ccb6"
+  url "https://files.pythonhosted.org/packages/17/a9/a4852a0abab9c6f63ef530894be52a035740fc450d3c8b977be0ae01e17e/pi_sessions_tui-1.2.0.tar.gz"
+  sha256 "8b01fdc3e3b66585042a929adc80deb1ef7e986ac954ec4df542428aae9fd677"
   license "MIT"
 
   depends_on "python@3.14"
